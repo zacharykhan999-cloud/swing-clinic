@@ -23,6 +23,10 @@ publicDir = "artifacts/swing-clinic/dist/public"
 serve = "static"
 
 [[services.production.rewrites]]
+from = "/admin"
+to = "/index.html"
+
+[[services.production.rewrites]]
 from = "/*"
 to = "/index.html"
 
